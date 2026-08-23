@@ -1,6 +1,6 @@
 # XAI for Skin Disease Diagnosis
 **Explainable Artificial Intelligence for Dermatology**  
-*Tulika Dabral & Vanshika Rastogi*
+ **Vanshika Rastogi**
 
 ---
 
